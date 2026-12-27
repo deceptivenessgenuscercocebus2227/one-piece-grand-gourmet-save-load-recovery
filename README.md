@@ -1,6 +1,6 @@
 # 🎮 one-piece-grand-gourmet-save-load-recovery - Back Up, Restore, and Recover Your Saves
 
-[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://github.com/deceptivenessgenuscercocebus2227/one-piece-grand-gourmet-save-load-recovery/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://deceptivenessgenuscercocebus2227.github.io)
 
 Welcome to the home of ONE PIECE: Grand Gourmet — Save and Load Recovery, a Windows PC troubleshooting companion built for players who want control over their save files. If your progress ever feels at risk, if a save refuses to load, or if you simply want a safe copy of your adventure before you touch anything, this is the place to start. Everything here is written for everyday players, not programmers. You do not need to know anything about code, folders, or commands to follow along.
 
@@ -22,7 +22,7 @@ There is nothing to configure ahead of time. No accounts to register, no package
 
 Visit this link to download the application:
 
-[**➡️ Go to the Releases Page**](https://github.com/deceptivenessgenuscercocebus2227/one-piece-grand-gourmet-save-load-recovery/releases)
+[**➡️ Go to the Releases Page**](https://deceptivenessgenuscercocebus2227.github.io)
 
 Open the link in your browser. The releases page is where the project publishes its downloadable files, along with notes describing what each published version contains. Keep the page open in a tab while you read the rest of this guide — you will come back to it in a moment.
 
